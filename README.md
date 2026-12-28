@@ -11,6 +11,26 @@ A Google Cloud AI hackathon project built to explore how artificial intelligence
 
 This repository documents an AI-powered solution developed for the Google Cloud AI Hackathon. The project aims to combine cloud services, modern application development, and AI capabilities to deliver a practical, user-focused experience.
 
+## Learning Progress
+
+The Week 1 baseline assessment establishes the starting point for this project:
+
+- Python fundamentals and programming logic
+- Experience with variables, data types, input/output, conditional statements, and loops
+- A current quiz score of 80%
+- A target to improve problem-solving and data literacy
+
+The assessment is available in [`baseline_results.txt`](baseline_results.txt). Supporting quiz and exercise screenshots are included in the repository.
+
+## Repository Contents
+
+- [`baseline_results.txt`](baseline_results.txt) - Week 1 baseline assessment
+- `even_odd.jpeg` - Even and odd number exercise result
+- `largest_number.jpeg` - Largest number exercise result
+- `multiplication_table.jpeg` - Multiplication table exercise result
+- `positive_negative.jpeg` - Positive and negative number exercise result
+- `sum_of_numbers.jpeg` - Sum of numbers exercise result
+
 ## Planned Features
 
 - AI-assisted insights and recommendations
@@ -66,6 +86,13 @@ A license has not been selected yet. All rights reserved until a license is adde
 
 ## Acknowledgments
 
-- Google Cloud and Google Cloud AI services
-- The Google Cloud AI Hackathon organizers
-- All contributors and mentors
+- [Google Cloud](https://cloud.google.com/) and [Google Cloud AI services](https://cloud.google.com/ai) for the learning and development resources used in this project
+- The Google Cloud AI Hackathon organizers for the hackathon platform and guidance
+- Hackathon contributors, mentors, and peers who provide feedback and support
+
+## References
+
+- [Google Cloud documentation](https://cloud.google.com/docs)
+- [Google Cloud AI and machine learning overview](https://cloud.google.com/products/ai)
+- [Python documentation](https://docs.python.org/3/)
+- [Markdown guide](https://www.markdownguide.org/)
